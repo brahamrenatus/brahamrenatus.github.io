@@ -53,7 +53,7 @@
 
   <h2>Penyimpanan</h2>
   <p>Catatan budidaya, isi pesan asalnya, dan nomor pengirim disimpan di basis data layanan selama dibutuhkan untuk pencatatan, atau sampai dihapus atas permintaan. Akses ke basis data dibatasi untuk pengelola layanan.</p>
-  <p>Basis data dicadangkan seminggu sekali, dan delapan cadangan mingguan terbaru disimpan. Pengelola juga membuat cadangan tambahan sebelum mengubah basis data. Server menyimpan log kerja bot, misalnya status pengiriman balasan.</p>
+  <p>Basis data dicadangkan setiap hari, dan empat belas cadangan harian terbaru disimpan. Pengelola juga membuat cadangan tambahan sebelum mengubah basis data. Server menyimpan log kerja bot, misalnya status pengiriman balasan.</p>
 
   <h2 id="data-deletion">Permintaan penghapusan data</h2>
   <p>Kirim permintaan dengan tulisan “Hapus data saya” lewat salah satu jalur ini:</p>
@@ -65,7 +65,7 @@
   <ul>
     <li><b>Yang dihapus dari basis data:</b> nomor, nama, dan isi pesan Anda.</li>
     <li><b>Yang dapat tetap disimpan:</b> angka budidaya milik tambak, seperti jumlah pakan, tanpa identitas Anda.</li>
-    <li><b>Cadangan mingguan:</b> salinan data Anda hilang saat cadangan itu tergantikan yang baru, paling lama sekitar 8 minggu.</li>
+    <li><b>Cadangan harian:</b> salinan data Anda hilang saat cadangan itu tergantikan yang baru, paling lama sekitar 2 minggu.</li>
     <li><b>Cadangan tambahan:</b> cadangan yang dibuat sebelum perubahan basis data, termasuk yang dibuat tepat sebelum data Anda dihapus, dihapus pengelola sesudah berumur 8 minggu. Cadangan ini hanya dipakai bila data perlu dipulihkan.</li>
     <li><b>Log server:</b> tidak dihapus satu per satu. Catatan lama terhapus otomatis secara bergilir.</li>
   </ul>
