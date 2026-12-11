@@ -1,0 +1,124 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --blue: #165c9e;
+  --blue-light: #2873b8;
+  --teal: #0c6e80;
+  --orange: #ee6a2c;
+  --paper: #f0f5fa;
+  --white: #fff;
+  --ink: #10283f;
+  --muted: #51647a;
+  --shadow: 0 24px 48px -20px rgb(13 48 84 / 38%);
+  --gutter: 24px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1, h2, p, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--blue); text-underline-offset: 3px; }
+
+h1, h2 { text-wrap: balance; line-height: 1.15; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.125rem, 1.45rem + 2.9vw, 3.375rem); font-weight: 800; }
+h2 { font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.25rem); font-weight: 800; }
+
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { width: 100%; max-width: 1168px; margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding: 72px 0; }
+.icon { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Brand and navigation */
+.topbar { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+.brand { color: inherit; text-decoration: none; font-weight: 800; font-size: 1.0625rem; letter-spacing: -.01em; line-height: 1.15; padding: 10px 0; }
+.nav-contact { color: inherit; font-weight: 700; font-size: .9375rem; padding: 10px 0; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 12px 22px; border-radius: 14px; font-weight: 700; text-decoration: none; transition: transform .15s ease, background-color .15s ease; }
+.button:hover { transform: translateY(-2px); }
+.button .icon { width: 20px; height: 20px; }
+.button-light { background: var(--white); color: var(--blue); }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; color: var(--white); background: var(--blue); border-radius: 0 0 36px 36px; }
+.waves { position: absolute; left: 0; bottom: 0; width: 100%; min-width: 1000px; max-width: none; height: 280px; fill: none; stroke: rgb(255 255 255 / 13%); stroke-width: 3; }
+.hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -140px; top: -230px; border-radius: 50%; background: var(--blue-light); opacity: .55; }
+.hero-grid { position: relative; display: grid; gap: 44px; padding-top: 28px; padding-bottom: 48px; }
+.hero-copy p { margin-top: 18px; max-width: 33em; font-size: 1.0625rem; color: #e3eef9; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+.stage { position: relative; display: flex; flex-direction: column; align-items: center; }
+
+/* Phone frame */
+.phone { position: relative; width: 100%; max-width: 248px; padding: 8px; border-radius: 34px; background: #16222e; box-shadow: var(--shadow); }
+.phone img { width: 100%; height: auto; border-radius: 27px; }
+.sample-tag { position: absolute; z-index: 1; top: -13px; left: 50%; transform: translateX(-50%); padding: 4px 13px; border-radius: 13px; background: #ffd9c2; color: #6b2a08; font-size: .8125rem; font-weight: 700; line-height: 18px; white-space: nowrap; }
+
+.stage figcaption { margin-top: 14px; text-wrap: balance; font-size: .875rem; color: #d3e4f4; text-align: center; }
+
+/* Contact */
+.contact { position: relative; overflow: hidden; color: var(--white); background: var(--teal); }
+.contact .waves { bottom: -70px; }
+.contact-grid { position: relative; display: grid; gap: 32px; }
+.contact p { margin-top: 12px; max-width: 32em; color: #dcecef; }
+.contact .button { margin-top: 26px; color: var(--teal); }
+.contact address { display: grid; gap: 20px; font-style: normal; }
+.contact address b { display: block; font-size: .9375rem; font-weight: 600; color: #cbe3e7; }
+.contact address a { color: inherit; font-size: 1.375rem; font-weight: 800; letter-spacing: -.01em; text-decoration: none; }
+.contact address a:hover { text-decoration: underline; }
+
+/* Footer */
+.footer { padding: 28px 0; font-size: .9375rem; color: var(--muted); background: var(--paper); }
+.footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; }
+.footer a { font-weight: 600; }
+.nowrap { white-space: nowrap; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+/* Policy page */
+.page-head { color: var(--white); background: var(--blue); border-radius: 0 0 36px 36px; }
+.page-head .wrap:last-child { padding-top: 24px; padding-bottom: 44px; }
+.page-head p { margin-top: 12px; color: #e3eef9; }
+.page-head h1 { font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem); }
+.policy { padding-top: 44px; padding-bottom: 64px; }
+.policy > * { max-width: 720px; }
+.policy h2 { margin: 40px 0 12px; font-size: 1.375rem; letter-spacing: -.01em; }
+.policy p + p, .policy ul + p { margin-top: 12px; }
+.policy a { overflow-wrap: anywhere; }
+.policy ul { display: grid; gap: 8px; margin-top: 12px; padding-left: 1.25em; list-style: disc; }
+.policy li::marker { color: var(--blue); }
+
+@media (min-width: 620px) {
+  .footer-links { margin-left: auto; }
+}
+
+@media (min-width: 900px) {
+  .section { padding: 104px 0; }
+  .topbar { padding-top: 24px; padding-bottom: 24px; }
+
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); gap: 64px; align-items: center; padding-top: 12px; padding-bottom: 64px; }
+  .hero-copy p { font-size: 1.125rem; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 64px; align-items: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+  .button:hover { transform: none; }
+}
